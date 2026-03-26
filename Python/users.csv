@@ -1,0 +1,6 @@
+userID,email,password,firstname,surname,phone,address,postcode,DoB,isAdmin,isHigherAdmin
+1,customer@.,test,cus,tomer,07000000000,00 Cust Road,XX00XX,01/01/01,False,False
+2,admin@.,test,ad,min,07777777777,00 Ad Road,XX00XX,01/01/01,True,False
+3,high@.,test,higher,admin,07111111111,00 Ha Road,xx00xx,01/01/01,True,True
+4,new_user@gmail.com,password,new,user,07000000000,00 new street,XX00XX,01/01/2001,False,False
+5,newusr@.,test,new,user,11111111111,mike,ch54ut,06/01/2008,False,False

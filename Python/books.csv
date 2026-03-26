@@ -1,0 +1,22 @@
+bookID,image,title,genre,author,description,releaseyear,pagenum,totalcopies
+1,BookCover/1984.png,1984,Dystopian,George Orwell,A man struggles against a totalitarian surveillance state,1949,328,6
+2,BookCover/dune.png,Dune,Science Fiction,Frank Herbert,A noble family becomes entangled in a war for a desert planet,1965,412,5
+3,BookCover/gone_girl.png,Gone Girl,Thriller,Gillian Flynn,A marriage turns dark when a wife mysteriously disappears,2012,422,4
+4,BookCover/harry_potter.png,Harry Potter and the Philosopher's Stone,Fantasy,J.K. Rowling,A boy discovers he is a wizard and attends Hogwarts,1997,223,10
+5,BookCover/harry_potter_chamber.png,Harry Potter and the Chamber of Secrets,Fantasy,J.K. Rowling,A dark force terrorizes Hogwarts students,1998,251,9
+6,BookCover/life_of_pi.png,Life of Pi,Adventure,Yann Martel,A boy survives at sea with a Bengal tiger,2001,331,4
+7,BookCover/maze_runner.png,The Maze Runner,Science Fiction,James Dashner,Teens trapped in a deadly maze search for escape,2009,375,6
+8,BookCover/pride_and_prejudice.png,Pride and Prejudice,Romance,Jane Austen,A classic tale of love and misunderstandings,1813,279,7
+9,BookCover/the_alchemist.png,The Alchemist,Adventure,Paulo Coelho,A shepherd travels to find his personal legend,1988,208,8
+10,BookCover/the_book_thief.png,The Book Thief,Historical,Markus Zusak,A girl steals books in Nazi Germany,2005,552,5
+11,BookCover/the_catcher_in_the_rye.png,The Catcher in the Rye,Classic,J.D. Salinger,A teenager recounts days in New York City,1951,277,6
+12,BookCover/the_da_vinci_code.png,The Da Vinci Code,Mystery,Dan Brown,A symbologist uncovers a religious conspiracy,2003,489,8
+13,BookCover/the_fault_in_our_stars.png,The Fault in Our Stars,Romance,John Green,Two teens fall in love while battling illness,2012,313,7
+14,BookCover/the_girl_with_the_dragon_tattoo.png,The Girl with the Dragon Tattoo,Crime,Stieg Larsson,A journalist investigates a decades-old disappearance,2005,465,5
+15,BookCover/the_great_gatsby.png,The Great Gatsby,Classic,F. Scott Fitzgerald,A mysterious millionaire pursues lost love,1925,180,6
+16,BookCover/the_handmaids_tale.png,The Handmaid's Tale,Dystopian,Margaret Atwood,A woman lives under a strict oppressive regime,1985,311,5
+17,BookCover/the_hobbit.png,The Hobbit,Fantasy,J.R.R. Tolkien,A hobbit journeys to reclaim a lost kingdom,1937,310,9
+18,BookCover/the_hunger_games.png,The Hunger Games,Dystopian,Suzanne Collins,A girl fights for survival in a deadly arena,2008,374,10
+19,BookCover/the_lord_of_the_rings.png,The Lord of the Rings,Fantasy,J.R.R. Tolkien,A fellowship attempts to destroy a powerful ring,1954,1178,4
+20,BookCover/the_shining.png,The Shining,Horror,Stephen King,A family faces terror in an isolated hotel,1977,447,5
+21,BookCover/to_kill_a_mockingbird.png,To Kill a Mockingbird,Classic,Harper Lee,A lawyer defends an innocent man in the Deep South,1960,281,8
